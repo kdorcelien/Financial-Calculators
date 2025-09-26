@@ -83,7 +83,7 @@ public class FinancialCalculator {
 
             System.out.print("Please enter pay out Length(T): ");
             int T = calculator.nextInt();
-            double balanceNeeded = P / Math.pow(1 + I , T);
+            double balanceNeeded = P *(1 -(1/Math.pow(1+I , T)))/ I * (1 + I) ;
 
             System.out.printf("Your daily need an investment of: $ " + String.format("%.2f", balanceNeeded));
 
